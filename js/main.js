@@ -52,6 +52,7 @@
       projects: [
         { tag: 'Eigenaar · Brandstofprijzen-app' },
         { tag: 'Co-founder · GPS-kloksysteem' },
+        { tag: 'Barbershop · Website' },
         { tag: 'Software & strategie' },
         { tag: 'Groeistrategie' },
         { tag: 'Printerinkt · Webshop' },
@@ -137,6 +138,7 @@
       projects: [
         { tag: 'Owner · Fuel price app' },
         { tag: 'Co-founder · GPS time-clock system' },
+        { tag: 'Barbershop · Website' },
         { tag: 'Software & strategy' },
         { tag: 'Growth strategy' },
         { tag: 'Printer ink · Webshop' },
